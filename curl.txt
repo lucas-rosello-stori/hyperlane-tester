@@ -1,0 +1,3 @@
+curl -v -X POST --location 'https://internal-gateway.storicarddev.com/v1/genai-blackbolt-voicebot/queue-calls' \
+--header 'X-Request-Id: test-health-001' \
+--header 'X-Stori-Authorization: SharedServices#genai-blackbolt-voicebot'
